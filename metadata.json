@@ -1,0 +1,5 @@
+{
+  "name": "KhmerSmart Review",
+  "description": "A linguistic tool for improving Khmer written content using Gemini 1.5. Features contextual spell correction, grammar refinement, tone adjustment, and transliteration.",
+  "requestFramePermissions": []
+}
